@@ -57,7 +57,7 @@
 <img src="https://skillicons.dev/icons?i=react,vite,nextjs,vue,html,css,js,ts,tailwind,vitest" /> 
 
 ### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,py,mysql,prisma" /> 
+<img src="https://skillicons.dev/icons?i=nodejs,express,nest,py,mysql,prisma" />
 
 ### Deployments
 <img src="https://skillicons.dev/icons?i=aws,netlify,vercel,docker" /> 
