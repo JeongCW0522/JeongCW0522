@@ -70,10 +70,10 @@
 
 ## 💻 Projects
 ### 운영 중인 서비스
-| 프로젝트명 | 설명 | 기간 | 배포 주소 |
-|-----------|------|------|------|
-| [**MoaJob**](https://github.com/JeongCW0522/MoaJob) | 여러 채용 사이트에 흩어진 공고를 모아 관리하는 취업 공고 관리 서비스 | 2026.11 - 진행 중 | [🔗 서비스 바로가기](https://moa-job.vercel.app/jobs) |
-| [**MarketBTI**](https://github.com/MarketBTI/MarketBTI-Frontend) | 소비데이터 기반 상권별 위험 진단 및 창업 의사결정 지원 서비스 | 2026.08 ~ 2026.09 | [🔗 서비스 바로가기](https://market-bti.vercel.app/) |
+| 프로젝트명 | 설명 | 기간 |
+|-----------|------|------|
+| [**MoaJob**](https://github.com/JeongCW0522/MoaJob)<br>[🔗 서비스 바로가기](https://moa-job.vercel.app/) | 여러 채용 사이트에 흩어진 공고를 모아 관리하는 취업 공고 관리 서비스 | 2026.11 ~ 진행 중 |
+| [**MarketBTI**](https://github.com/MarketBTI/MarketBTI-Frontend)<br>[🔗 서비스 바로가기](https://market-bti.vercel.app/) | 소비데이터 기반 상권별 위험 진단 및 창업 의사결정 지원 서비스 | 2026.08 ~ 2026.09 |
 
 ### 그 외 프로젝트
 - [**IPillGood**](https://github.com/UMC-I-Pill-Good/IPillGood-client) · 2026.06 ~ 2026.08
