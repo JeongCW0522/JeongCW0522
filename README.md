@@ -69,15 +69,19 @@
 
 
 ## 💻 Projects
-| 프로젝트명 | 설명 | 기간 | 수상 |
+### 운영 중인 서비스
+| 프로젝트명 | 설명 | 기간 | 배포 주소 |
 |-----------|------|------|------|
-| [**INSIGHT BOX**](https://github.com/Leets-Official/BOOKMARK-FE) | 저장한 콘텐츠를 다시 꺼내보는 북마크 플랫폼 | 2025.06 ~ 2025.08 | 대상 |
-| [**JobMate.AI**](https://github.com/JobMate-team/jobmate-frontend) | AI 기반 면접 코칭 플랫폼 | 2025.11 ~ 2025.12 | 최우수상 |
-| [**SINO**](https://github.com/UMC-SINO/SINO-Front) | 한 해의 경험을 감정 기반으로 정리해주는 회고 서비스 | 2025.12 | 우수상 |
-| [**Nova**](https://github.com/NOVA-9th/nova-fe) | AI 기반 맞춤형 개발자 뉴스 피드 서비스 | 2025.12 ~ 2026.02 | |
-| [**SafeSign.AI**](https://github.com/SafeSignProject/safeSign-frontend) | AI 기반 계약서 보호 서비스 | 2026.3 ~ 2026.5 | |
-| [**IPillGood**](https://github.com/UMC-I-Pill-Good/IPillGood-client) | 나에게 맞는 영양제를 추천하고 관리하는 맞춤형 건강 서비스 | 2026.6 ~ 2026.8 | |
-| [**MarketBTI**](https://github.com/MarketBTI/MarketBTI-Frontend) | 소비데이터 기반 상권별 위험 진단 및 창업 의사결정 지원 서비스 | 2026.8 ~ 2026.9 | |
+| [**MoaJob**](https://github.com/JeongCW0522/MoaJob) | 여러 채용 사이트에 흩어진 공고를 모아 관리하는 취업 공고 관리 서비스 | 2026.11 - 진행 중 | [🔗 서비스 바로가기](https://moa-job.vercel.app/jobs) |
+| [**MarketBTI**](https://github.com/MarketBTI/MarketBTI-Frontend) | 소비데이터 기반 상권별 위험 진단 및 창업 의사결정 지원 서비스 | 2026.08 ~ 2026.09 | [🔗 서비스 바로가기](https://market-bti.vercel.app/) |
+
+### 그 외 프로젝트
+- [**IPillGood**](https://github.com/UMC-I-Pill-Good/IPillGood-client) · 2026.06 ~ 2026.08
+- [**SafeSign.AI**](https://github.com/SafeSignProject/safeSign-frontend) · 2026.03 ~ 2026.05
+- [**Nova**](https://github.com/NOVA-9th/nova-fe) · 2025.12 ~ 2026.02
+- [**SINO**](https://github.com/UMC-SINO/SINO-Front) · 2025.12 · 🏅 우수상
+- [**JobMate.AI**](https://github.com/JobMate-team/jobmate-frontend) · 2025.11 ~ 2025.12 · 🏆 최우수상
+- [**INSIGHT BOX**](https://github.com/Leets-Official/BOOKMARK-FE) · 2025.06 ~ 2025.08 · 🏆 대상
 
 <!--
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JeongCW0522&theme=nord_dark)
